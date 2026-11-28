@@ -5,7 +5,8 @@
 @media(max-width:500px){
   .hero{min-height:562px;min-height:min(562px,calc(100dvh - 196px))}
   .hero-inner{padding-top:40px;padding-bottom:20px}
-  .feature{margin-top:36px}
+  .hero .btn{margin-top:48px}
+  .feature{margin-top:12px}
   .quick .wrap{padding-top:12px;padding-bottom:12px;gap:6px 12px}
   .quick a{padding:7px 0}
 }
