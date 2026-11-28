@@ -10,3 +10,10 @@
   .quick .wrap{padding-top:12px;padding-bottom:12px;gap:6px 12px}
   .quick a{padding:7px 0}
 }
+
+/* Desktop: compact opening composition; preserve mobile and tablet layouts. */
+@media(min-width:851px){
+  .hero{min-height:550px}
+  .hero-inner{padding-top:24px;padding-bottom:32px}
+  .feature{margin-top:25px}
+}
