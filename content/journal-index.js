@@ -9,6 +9,17 @@ window.ZL_CATALOG = {
       "cover": "assets/images/image-01.webp",
       "href": "journal/2026/11/index.html",
       "status": "draft"
+    },
+    {
+      "id": "2026/12",
+      "label": "Dezember 2026",
+      "title": "Zwischen Nebel und Licht",
+      "cover": "journal/2026/12/images/cover.webp",
+      "archive_cover": "journal/2026/12/images/cover.webp",
+      "cover_layout": "complete",
+      "href": "journal/2026/12/index.html",
+      "editorial_id": "predigtstuhl",
+      "status": "approved"
     }
   ],
   "articles": [
@@ -35,6 +46,19 @@ window.ZL_CATALOG = {
       "category": null,
       "hotel_id": null,
       "status": "draft"
+    },
+    {
+      "id": "predigtstuhl",
+      "title": "Predigtstuhl – Zwischen Nebel und Licht",
+      "summary": "Dichter, blauer Nebel legte sich über den Berg. Die Sonne drang durch die Wolken – als klar umrissene Scheibe im gedämpften Licht.",
+      "publication_date": null,
+      "issue": "2026/12",
+      "cover": "journal/2026/12/predigtstuhl/images/predigtstuhl-01.webp",
+      "href": "journal/2026/12/predigtstuhl/index.html",
+      "category": null,
+      "hotel_id": null,
+      "role": "editorial",
+      "status": "approved"
     }
   ],
   "cafes": [
