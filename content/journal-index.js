@@ -16,10 +16,15 @@ window.ZL_CATALOG = {
       "title": "Zwischen Nebel und Licht",
       "cover": "journal/2026/12/images/cover.webp",
       "archive_cover": "journal/2026/12/images/cover.webp",
-      "cover_layout": "complete",
       "href": "journal/2026/12/index.html",
       "editorial_id": "predigtstuhl",
-      "status": "approved"
+      "status": "approved",
+      "source_artwork": "journal/2026/12/predigtstuhl/images/predigtstuhl-02.webp",
+      "hero_image": "journal/2026/12/predigtstuhl/images/predigtstuhl-02.webp",
+      "hero_title": "Zwischen Nebel und Licht.",
+      "hero_summary": "Der Predigtstuhl im blauen Nebel. Ein Winterbild aus den Alpen.",
+      "hero_position": "center 50%",
+      "hero_position_mobile": "center 50%"
     }
   ],
   "articles": [
