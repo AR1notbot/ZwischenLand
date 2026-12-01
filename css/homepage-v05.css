@@ -32,3 +32,6 @@
 .approved-hero .read{right:4%}
 .approved-hero .comment{line-height:1.3;margin-top:5%;max-width:23ch}
 .approved-hero .place{letter-spacing:.08em}}
+
+/* Full-width navigation, with article rows retaining the existing reading width. */
+.home-feed{width:100%;max-width:none;padding-left:0;padding-right:0}.home-feed>.story{max-width:1260px;margin-inline:auto;padding-inline:clamp(16px,5vw,64px)}.home-feed>.tiles{width:100%;grid-template-columns:repeat(3,minmax(0,1fr));margin-inline:0}.home-feed>.tiles .tile{min-width:0}
