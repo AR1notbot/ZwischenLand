@@ -10,3 +10,25 @@
 
 /* Responsive monthly hero; original artwork is unchanged. */
 .hero-summary{max-width:38ch;margin-top:12px;font-size:clamp(15px,1.5vw,19px);line-height:1.45;color:#fff;text-shadow:0 1px 5px #101d24}.hero{min-height:clamp(450px,44vw,720px)}@media(max-width:600px){.hero{min-height:clamp(340px,110vw,560px)}.hero:before{background-position:var(--hero-position-mobile,center 53%)}.hero-summary{max-width:34ch}.hero-inner{padding-top:30px}}
+
+/* Author-approved full-frame hero, December 2026. */
+.hero.approved-hero{position:relative;display:block;width:100%;isolation:isolate;color:#fff;container-type:inline-size}
+.approved-hero .art{display:block;width:100%;height:auto}
+.approved-hero .mast,.approved-hero .month,.approved-hero .feature,.approved-hero .read{position:absolute;margin:0;text-shadow:0 1px 3px #101822,0 1px 8px #101822}
+.approved-hero .mast{left:5%;top:3%;font:normal clamp(27px,6.6cqw,100px)/1 Georgia,serif;letter-spacing:-.055em}
+.approved-hero .mast span{color:#efc18b}
+.approved-hero .month{right:5%;top:4.5%;font-size:clamp(9px,1.3cqw,20px);letter-spacing:.08em;text-transform:uppercase}
+.approved-hero .feature{right:5%;top:18%;width:43%;text-align:right}
+.approved-hero .place{font-size:clamp(9px,1.35cqw,22px);font-weight:bold;letter-spacing:.14em;color:#f1ce9f}
+.approved-hero .feature h2{font:normal clamp(22px,5.1cqw,78px)/1.07 Georgia,serif;margin:1.2% 0 2.5%}
+.approved-hero .title{font:normal clamp(15px,3cqw,45px)/1.13 Georgia,serif;margin:0}
+.approved-hero .comment{font-size:clamp(11px,1.65cqw,25px);line-height:1.45;max-width:23ch;margin:5% 0 0 auto}
+.approved-hero .read{bottom:4%;right:5%;font-size:clamp(11px,1.4cqw,21px);border-bottom:1px solid #fff;padding-bottom:3px}
+.hero.approved-hero:focus-visible{outline:3px solid #d5a26b;outline-offset:-3px}
+.hero.approved-hero{min-height:0;background:none;overflow:visible}.hero.approved-hero:before{display:none}.approved-hero .art{object-fit:initial}.approved-hero .mast{margin:0}.approved-hero .mast span{color:#efc18b}
+@media(max-width:600px){.approved-hero .feature{top:20%;width:49%;right:4%}
+.approved-hero .mast{left:4%}
+.approved-hero .month{right:4%}
+.approved-hero .read{right:4%}
+.approved-hero .comment{line-height:1.3;margin-top:5%;max-width:23ch}
+.approved-hero .place{letter-spacing:.08em}}

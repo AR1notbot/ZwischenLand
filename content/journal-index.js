@@ -23,8 +23,12 @@ window.ZL_CATALOG = {
       "hero_image": "journal/2026/12/predigtstuhl/images/predigtstuhl-02.webp",
       "hero_title": "Zwischen Nebel und Licht.",
       "hero_summary": "Der Predigtstuhl im blauen Nebel. Ein Winterbild aus den Alpen.",
-      "hero_position": "center 50%",
-      "hero_position_mobile": "center 50%"
+      "hero_layout": "full-frame",
+      "hero_place": "BAD REICHENHALL",
+      "hero_heading": "Predigtstuhl",
+      "hero_alt": "Künstlerische Interpretation des Predigtstuhls in blauem Nebel",
+      "hero_width": 1600,
+      "hero_height": 1205
     }
   ],
   "articles": [
