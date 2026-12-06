@@ -20,15 +20,30 @@ window.ZL_CATALOG = {
       "editorial_id": "predigtstuhl",
       "status": "approved",
       "source_artwork": "journal/2026/12/predigtstuhl/images/predigtstuhl-02.webp",
-      "hero_image": "journal/2026/12/predigtstuhl/images/predigtstuhl-02.webp",
-      "hero_title": "Zwischen Nebel und Licht.",
-      "hero_summary": "Der Predigtstuhl im blauen Nebel. Ein Winterbild aus den Alpen.",
-      "hero_layout": "full-frame",
+      "hero_image": "journal/2026/12/images/hero-B.webp",
+      "hero_title": "Zwischen Nebel und Licht",
+      "hero_summary": "Auf dem Berg lag dichter, blauer Nebel. Dann brach die Sonne durch – ein seltener Moment, den man festhalten möchte.",
+      "hero_layout": "responsive-ab",
       "hero_place": "BAD REICHENHALL",
       "hero_heading": "Predigtstuhl",
       "hero_alt": "Künstlerische Interpretation des Predigtstuhls in blauem Nebel",
-      "hero_width": 1600,
-      "hero_height": 1205
+      "hero_width": 2048,
+      "hero_height": 1542,
+      "hero_image_b": "journal/2026/12/images/hero-B.webp",
+      "hero_image_a": "journal/2026/12/images/hero-A.webp",
+      "hero_width_a": 1529,
+      "hero_height_a": 2048,
+      "hero_subtitle_lines": [
+        "Zwischen Nebel",
+        "und Licht"
+      ],
+      "hero_teaser_lines_a": [
+        "Auf dem Berg lag dichter,",
+        "blauer Nebel. Dann brach die",
+        "Sonne durch – ein seltener",
+        "Moment, den man",
+        "festhalten möchte."
+      ]
     }
   ],
   "articles": [

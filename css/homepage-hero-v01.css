@@ -1,0 +1,37 @@
+/* Homepage Hero A/B v0.1 — shared style and portrait overrides from approved templates. */
+.zl-hero{position:relative;display:block;width:100%;container-type:inline-size;color:#fff;text-decoration:none;isolation:isolate}
+.zl-hero .art{display:block;width:100%;height:auto}
+.zl-hero .masthead,.zl-hero .month,.zl-hero .feature{position:absolute;text-shadow:0 1px 3px #101a25,0 1px 7px #101a25b3}
+.zl-hero .masthead{left:5.1%;top:5.7%;width:65%;}
+.zl-hero .brand{font-family:Georgia,'Times New Roman',serif;font-weight:400;font-size:8.6cqw;line-height:1;letter-spacing:-.045em;white-space:nowrap;margin:0;color:#fff}
+.zl-hero .brand span{color:#edbd87}
+.zl-hero .mountain{position:absolute;top:-3.2cqw;left:64%;width:11.2cqw;height:3.5cqw;filter:drop-shadow(0 1px 2px #17232e)}
+.zl-hero .tagline{font-size:1.55cqw;letter-spacing:.31em;margin:1.1cqw 0 0 5.2cqw;white-space:nowrap}
+.zl-hero .month{right:3.1%;top:3.0%;font-size:1.5cqw;letter-spacing:.055em;margin:0}
+.zl-hero .feature{right:3.6%;top:27.5%;width:46%;text-align:right}
+.zl-hero .place{font-size:1.65cqw;font-weight:700;letter-spacing:.18em;color:#edbd87;margin:0 0 .45cqw}
+.zl-hero .heading{font:italic 6.25cqw/1.05 Georgia,'Times New Roman',serif;letter-spacing:-.025em;margin:0}
+.zl-hero .subtitle{font:italic 3.15cqw/1.1 Georgia,'Times New Roman',serif;margin:1.1cqw 0 0}
+.zl-hero .rule{width:9.1cqw;height:.16cqw;background:#edbd87;margin:1.8cqw 0 1.25cqw auto}
+.zl-hero .teaser{font-size:1.6cqw;line-height:1.45;letter-spacing:.015em;max-width:29ch;margin:0 0 0 auto;text-shadow:0 1px 3px #111c28,0 1px 7px #111c28,0 0 1px #111c28}
+.zl-hero:focus-visible{outline:3px solid #edbd87;outline-offset:-3px}
+.zl-hero{font:16px/normal Arial,Helvetica,sans-serif}
+.zl-hero picture{display:block;line-height:0}
+.zl-hero .art{object-fit:initial}
+.zl-hero .zl-a-break{display:none}
+@media (max-width:720px){
+.zl-hero[data-has-a]{width:100%;max-width:720px;margin:0 auto}
+.zl-hero[data-has-a] .masthead{left:7.45%;top:4.65%;width:72%;}
+.zl-hero[data-has-a] .brand{font-size:13cqw;letter-spacing:-.037em;line-height:1}
+.zl-hero[data-has-a] .mountain{top:-2.85cqw;left:75.6%;width:13.6cqw;height:4.15cqw}
+.zl-hero[data-has-a] .tagline{position:absolute;top:13.6cqw;left:7.8cqw;font-size:2.2cqw;letter-spacing:.51em;margin:0}
+.zl-hero[data-has-a] .month{right:2.55%;top:2.35%;font-size:1.98cqw;letter-spacing:.045em}
+.zl-hero[data-has-a] .feature{right:3.55%;top:30.15%;width:46%;text-align:right}
+.zl-hero[data-has-a] .place{font-size:2.35cqw;letter-spacing:.18em;margin:0 0 .45cqw;white-space:nowrap}
+.zl-hero[data-has-a] .heading{font-size:9.15cqw;line-height:1.00;letter-spacing:-.015em;white-space:nowrap}
+.zl-hero[data-has-a] .subtitle{font-size:4.35cqw;line-height:1.10;margin:.8cqw 0 0}
+.zl-hero[data-has-a] .rule{width:11.4cqw;height:.22cqw;margin:2.65cqw 0 1.65cqw auto}
+.zl-hero[data-has-a] .teaser{font-size:1.77cqw;line-height:1.43;letter-spacing:.015em;max-width:none;width:65%;margin:0 0 0 auto;white-space:nowrap}
+.zl-hero[data-has-a] .zl-a-break{display:inline}
+.zl-hero[data-has-a] .teaser:not([data-a-lines]){white-space:normal;width:100%}
+}
