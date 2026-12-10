@@ -72,6 +72,20 @@ window.ZL_CATALOG = {
       "status": "draft"
     },
     {
+      "id": "nachtzug-salzburg-krakau",
+      "title": "Nachtzug von Salzburg nach Krakau",
+      "summary": "Du schläfst am Rande der Alpen ein und wachst in Krakau auf. Europa ist näher, als man denkt.",
+      "publication_date": "2026-12-10",
+      "issue": "2026/12",
+      "cover": "journal/2026/12/nachtzug-salzburg-krakau/images/nachtzug-salzburg-krakau-01.webp",
+      "href": "journal/2026/12/nachtzug-salzburg-krakau/index.html",
+      "category": null,
+      "hotel_id": null,
+      "role": "article",
+      "layout": "text",
+      "status": "published"
+    },
+    {
       "id": "predigtstuhl",
       "title": "Predigtstuhl – Zwischen Nebel und Licht",
       "summary": "Dichter, blauer Nebel legte sich über den Berg. Die Sonne drang durch die Wolken – als klar umrissene Scheibe im gedämpften Licht.",
