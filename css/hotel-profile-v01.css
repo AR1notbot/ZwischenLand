@@ -3,3 +3,6 @@
 @media(max-width:720px){.logo{font-size:25px}.header-note{font-size:9px;letter-spacing:.07em}.crumb{padding-block:13px}.section-id{font-size:9px}.hero{grid-template-columns:1fr;min-height:0}.photo{grid-row:1;min-height:0;aspect-ratio:16/10}.hero-copy{padding:28px 23px 30px}.hero h1{font-size:clamp(40px,10vw,62px);margin-top:13px}.hero h1 span{margin-top:5px}.intro{font-size:16px}.cta{margin-top:21px;width:100%}.facts{gap:14px;padding-block:18px}.facts>div+div{padding-left:14px}.facts strong{font-size:13px}.content{grid-template-columns:1fr;gap:24px;padding-block:32px}.details{padding-left:16px}.region{padding-block:27px}.region-grid{grid-template-columns:1fr;gap:21px}.bottom{gap:15px;align-items:flex-start}.bottom a{font-size:12px}.photo-note{margin:12px;font-size:9px}}
 
 [hidden]{display:none!important}.region-links a{border-bottom:1px solid #ad8c73;padding-bottom:3px}.region-grid figure img{height:100%;object-fit:cover}.hero .cta:hover{background:#f5f3ed}.photo-credit{position:absolute;bottom:0;left:0;background:#20292de8;color:#fff;padding:6px 9px;font-size:10px}
+
+/* Keep the agreed accent palette; increase contrast only for small hero labels. */
+.hero .eyebrow{color:var(--subtitle)}
