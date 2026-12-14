@@ -109,6 +109,18 @@ window.ZL_CATALOG = {
       "href": "kaffee-wein/die-kunst-des-augenblicks/index.html",
       "category": null,
       "status": "draft"
+    },
+    {
+      "id": "mumm-jahrgangssekt-edeka",
+      "title": "Mumm & Co. Jahrgangssekt Extra Dry: Ein unprätentiöser Fund aus dem Edeka-Regal",
+      "summary": "Ein unprätentiöser Fund aus dem Edeka-Regal – und was Jahrgangssekt Extra Dry bedeutet.",
+      "publication_date": "2026-12-14",
+      "cover": "kaffee-wein/mumm-jahrgangssekt-edeka/images/mumm-jahrgangssekt-edeka-01.webp",
+      "href": "kaffee-wein/mumm-jahrgangssekt-edeka/index.html",
+      "category": null,
+      "hotel_id": null,
+      "status": "published",
+      "layout": "text"
     }
   ]
 };
