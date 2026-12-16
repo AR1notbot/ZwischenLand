@@ -39,7 +39,15 @@ window.ZL_HOTELS = [
     "palette": {"primary": "#493331", "accent": "#C68E70", "subtitle": "#EDC5AD"},
     "active": false,
     "href": "uebernachten/jugend-hotel-nuernberg/index.html",
-    "hero_photo": null,
+    "hero_photo": {
+      "src": "assets/hotels/jugend-hotel-nuernberg/hero-logo.webp",
+      "kind": "logo",
+      "alt": "Logo des Jugend-Hotels Nürnberg mit zwei gezeichneten Figuren",
+      "credit": "Hotellogo · vorläufiges Titelmotiv",
+      "source": "Vom Autor übermitteltes Logo, 17.12.2026.",
+      "rights_status": "pending",
+      "preview_only": true
+    },
     "region_photo": null,
     "related_journal": []
   },

@@ -14,3 +14,9 @@ header{background:#20292d;color:white}.bar{height:65px;display:flex;align-items:
 @media(max-width:360px){.bar{gap:7px}.header-note{max-width:100px;text-align:right}.section-id{text-align:right}}
 
 .hero h1 span:empty{display:none}
+
+/* A supplied logo can stand in for the hero photo without cropping or inventing imagery. */
+.photo.photo-logo{background:#fff}
+.photo-logo picture{display:grid;place-items:center;padding:30px 24px 48px}
+.photo-logo img{width:min(196px,100%);height:auto;object-fit:contain}
+@media(max-width:720px){.photo.photo-logo{aspect-ratio:16/10;min-height:180px}.photo-logo picture{padding:18px 16px 35px}}
