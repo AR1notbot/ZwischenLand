@@ -101,6 +101,18 @@ window.ZL_CATALOG = {
   ],
   "cafes": [
     {
+      "id": "delter-coffee-press",
+      "title": "Delter Coffee Press: Eine Alternative zur AeroPress",
+      "summary": "Kaffee auf Reisen: Wie das Injection Brewing der Delter Coffee Press eine klare, ausgewogene Tasse ermöglichen kann.",
+      "publication_date": "2026-12-17",
+      "cover": "kaffee-wein/delter-coffee-press/images/delter-coffee-press-01.webp",
+      "href": "kaffee-wein/delter-coffee-press/index.html",
+      "category": null,
+      "hotel_id": null,
+      "status": "published",
+      "layout": "text"
+    },
+    {
       "id": "die-kunst-des-augenblicks",
       "title": "Die Kunst des Augenblicks",
       "summary": "Gedanken bei einer Tasse Kaffee.",
