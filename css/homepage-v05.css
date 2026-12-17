@@ -38,3 +38,9 @@
 
 /* Hotel profile cards: shared by Homepage and Übernachten. */
 .hotel .hotel-thumb{width:100%;aspect-ratio:16/10;object-fit:cover;display:block;margin-bottom:12px}.hotel .hotel-placeholder{display:grid;place-items:center;background:linear-gradient(145deg,var(--hotel-tone) 0%,var(--hotel-tone) 65%,var(--hotel-accent) 65%,var(--hotel-accent) 67%,var(--hotel-tone) 67%);color:#fff}.hotel-placeholder span{border:1px solid #fff9;padding:5px 10px;font-size:10px;letter-spacing:.13em;text-transform:uppercase}.hotel-more{display:block;font-size:12px;font-weight:bold;margin-top:8px;color:#edbd87}.page .hotel-more{color:#845737}.hotel h3{overflow-wrap:anywhere}
+.home-feed>.tiles{grid-template-columns:repeat(4,minmax(0,1fr))}
+.home-feed>.tiles .tile:last-child{background:#123e40}
+.home-feed>.tiles .tile:last-child:hover{background:#205356}
+.home-feed>.tiles .tile strong{font-size:clamp(16px,2.1vw,24px)}
+@media(max-width:780px){.home-feed>.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:360px){.home-feed>.tiles .tile strong{font-size:14px}}
