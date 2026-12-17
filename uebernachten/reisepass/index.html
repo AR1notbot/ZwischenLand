@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Reisepass · ZwischenLand</title>
+  <link rel="stylesheet" href="../../css/homepage-v05.css">
+  <link rel="stylesheet" href="pass.css">
+  <script defer src="../../content/hotels-v05.js"></script>
+  <script defer src="bonus.js"></script>
+  <script defer src="pass.js"></script>
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="../../index.html">Zwischen<span>Land</span>.</a>
+  <nav id="languages" aria-label="Sprache"><button lang="de">DE</button><button lang="uk">УКР</button><button lang="en">EN</button></nav>
+</div></header>
+<main class="wrap">
+  <div class="tools">
+    <a class="return" href="../index.html"><span aria-hidden="true">‹</span> <span data-i="back">Übernachten</span></a>
+    <button class="under" id="rules" data-i="rules">So funktioniert’s</button>
+  </div>
+  <noscript>Bitte JavaScript aktivieren. Diese Demo bietet keine echten Rabatte.</noscript>
+  <section class="book" aria-labelledby="title">
+    <div class="cover">
+      <div class="kicker"><svg viewBox="0 0 52 20" width="48" height="22" aria-hidden="true"><path d="M1 18 12 10 16 13 27 2 35 10 38 8 51 18 M27 2 24 11 19 14 M35 10 36 15" fill="none" stroke="currentColor" stroke-width="1.7"/></svg><span data-i="club">Bonusprogramm</span></div>
+      <h1 id="title" data-i="title">Mein Reisepass</h1>
+      <p data-i="pitch"></p>
+      <button class="primary" id="add"><span aria-hidden="true">＋</span> <span data-i="add"></span></button>
+      <div class="notice"><b data-i="demo">Demo</b> <span data-i="note"></span></div>
+    </div>
+    <div class="strip" aria-live="polite">
+      <div class="track">
+        <div><h2 data-i="progress"></h2><p id="remaining"></p></div>
+        <div class="stamps" aria-hidden="true" id="marks"></div>
+      </div>
+      <div class="credit">
+        <div><h2 data-i="balance"></h2><p data-i="next"></p></div>
+        <strong id="balance"></strong>
+      </div>
+    </div>
+  </section>
+  <p role="status" id="status"></p>
+  <section class="tour" aria-labelledby="tour">
+    <div class="section-title"><h2 id="tour">Grand Tour</h2><span id="visited"></span></div>
+    <p id="tour-info"></p>
+    <div class="destinations" id="places"></div>
+  </section>
+  <section class="history" aria-labelledby="history">
+    <div class="section-title"><h2 id="history" data-i="history"></h2><button class="under" id="reset" data-i="reset"></button></div>
+    <ol id="list"></ol>
+    <p id="local"></p>
+  </section>
+</main>
+<footer><div class="wrap"><strong>ZwischenLand.</strong><span>Bayern · Alpen · und mehr</span></div></footer>
+<dialog id="modal" aria-labelledby="heading">
+  <div class="section-title"><h2 id="heading"></h2><button id="close" type="button">×</button></div>
+  <form id="form">
+    <label for="hotel" data-i="hotel"></label><select id="hotel" required></select>
+    <div class="row"><label for="count" data-i="nights"></label>
+      <div class="step"><button type="button" id="less">−</button><input id="count" type="number" min="1" max="30" step="1" value="1" inputmode="numeric" required><button type="button" id="more">+</button></div>
+    </div>
+    <fieldset><legend data-i="channel"></legend>
+      <label><input type="radio" name="channel" id="direct" checked> <span data-i="direct"></span></label>
+      <label><input type="radio" name="channel" id="portal"> <span data-i="portal"></span></label>
+    </fieldset>
+    <label id="redeem"><input type="checkbox" id="spend"> <span id="use"></span></label>
+    <p id="forecast" aria-live="polite"></p>
+    <button class="primary" id="submit" data-i="submit"></button>
+  </form>
+  <div id="info"></div>
+  <button class="primary" id="confirm"></button>
+</dialog>
+</body></html>

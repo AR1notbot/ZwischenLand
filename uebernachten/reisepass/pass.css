@@ -1,0 +1,112 @@
+:root{--deep:#142933;--gold:#edbd87;--rust:#884c28;--green:#145b55;--dim:#566061;--paper:#fffdf7}
+[hidden]{display:none!important}
+button,input,select{font:inherit;color:inherit}
+button{border:0;background:none;cursor:pointer;padding:0}
+button:disabled{opacity:.5;cursor:default}
+button,a,input,select{touch-action:manipulation}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #ca7c37;outline-offset:3px}
+#languages{display:flex;gap:4px}
+#languages button{padding:10px;font-size:14px;color:#d9dfdf;font-weight:600;line-height:1;border-radius:3px}
+#languages [aria-pressed=true]{color:var(--gold);background:#ffffff14}
+.tools,.section-title,.row,.track,.credit,.strip,.kicker,.stamps,.notice,.primary,.step{display:flex;align-items:center}
+.tools,.row,.section-title,.track,.credit{justify-content:space-between;gap:16px}
+.tools{min-height:62px;font-weight:600;font-size:14px}
+.return{display:flex;align-items:center;gap:8px}
+.return span:first-child{font-size:26px;font-weight:400;line-height:1;margin-bottom:3px}
+.under,.return:hover{color:var(--rust);text-decoration:underline;text-underline-offset:4px;font-weight:600;font-size:14px}
+.under:hover{color:var(--ink)}
+.book{border-radius:8px;overflow:hidden;box-shadow:0 6px 20px #20292d12;background:var(--paper)}
+.cover{color:white;position:relative;isolation:isolate;padding:clamp(28px,3.8vw,52px);background:#10232f}
+.cover:before{content:'';position:absolute;z-index:-1;inset:0 0 0 29%;background:linear-gradient(90deg,#10232f,rgba(16,35,47,.85) 13%,transparent 49%),url('../../assets/hotels/sporthotel-schoenau/hero-desktop.webp') center 53%/cover}
+.kicker{gap:14px;font-weight:700;color:var(--gold);text-transform:uppercase;letter-spacing:.18em;font-size:13px}
+h1{font-size:clamp(48px,5.7vw,78px);letter-spacing:-.06em;line-height:1.04;margin:16px 0}
+.cover p{font-size:clamp(17px,1.55vw,20px);line-height:1.43;max-width:min(48%,435px);color:#e4eaec;text-wrap:pretty}
+.primary{min-height:48px;justify-content:center;gap:10px;background:var(--gold);color:var(--deep);font-weight:bold;padding:11px 22px;border-radius:4px}
+.cover .primary{margin:27px 0 18px}
+.primary:hover:not(:disabled){background:#f8cc9c}
+.primary span:first-child{font-size:23px;line-height:1}
+.notice{color:#ebf0f3;gap:9px;font-size:14px}
+.notice b{font-size:12px;padding:2px 6px;letter-spacing:.07em;color:var(--gold);border:1px solid #edbd8780;text-transform:uppercase;border-radius:3px}
+.strip{align-items:stretch}
+.strip h2{font-size:19px;letter-spacing:-.03em}
+.strip p,.history p,.tour p{color:var(--dim);line-height:1.5}
+.strip p{font-size:15px;margin-top:3px}
+.track,.credit{padding:30px clamp(22px,3.6vw,50px)}
+.track{width:63%}
+.stamps{flex:none;gap:clamp(6px,.8vw,13px)}
+.mark{width:clamp(38px,4.1vw,56px);aspect-ratio:1;border:1.5px dashed #9ca29f;border-radius:50%;display:grid;place-items:center;color:#8f9b9b}
+.mark svg{width:61%;height:61%}
+.mark.filled{background:#e2eee7;color:var(--green);border:2px solid;box-shadow:inset 0 0 0 3px #fffdf7,inset 0 0 0 4px;transform:rotate(-9deg)}
+.credit{position:relative;flex:1;border-left:2px dashed #d0cfc4;background:#faf5eb}
+.credit:after,.credit:before{content:'';position:absolute;left:-10px;width:18px;height:18px;border-radius:50%;background:var(--cream)}
+.credit:after{bottom:-9px}.credit:before{top:-9px}
+.credit strong{font-size:clamp(34px,3.5vw,50px);letter-spacing:-.05em;white-space:nowrap;color:var(--rust);line-height:1.1}
+#status:not(:empty){padding:12px 18px;background:#dcece3;color:#144941;margin-top:14px}
+.tour,.history{margin:42px 0}
+.section-title h2{font-size:clamp(28px,3vw,40px);letter-spacing:-.055em;line-height:1.1}
+#visited{font-size:15px;font-weight:700;color:var(--green)}
+.tour>p{margin-top:7px}
+.destinations{display:grid;grid-template-columns:repeat(4,1fr);margin-top:24px;padding:24px 0;border-block:1px solid var(--line)}
+.destinations a{display:flex;align-items:center;gap:14px;padding:0 16px;border-left:1px solid var(--line)}
+.destinations a:first-child{padding-left:0;border-left:0}
+.destinations a:last-child{padding-right:0}
+.destinations a:hover strong{text-decoration:underline;text-underline-offset:4px}
+.destinations strong,.destinations small{display:block}
+.destinations strong{font-size:17px;line-height:1.2;letter-spacing:-.025em}
+.destinations small{font-size:14px;margin-top:5px;color:var(--dim)}
+.seal{width:clamp(62px,5.6vw,80px);flex:none;color:#596d72;transform:rotate(-8deg)}
+.done .seal,.done small{color:var(--green)}
+.done .seal{background:#cee4d9;border-radius:50%}
+.history .section-title h2{font-size:26px}
+#list{list-style:none;padding:0;margin:16px 0}
+#list li{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+#list li span{color:var(--green);font-weight:bold;text-align:right}
+#list small{display:block;font-size:14px;color:var(--dim)}
+#local{font-size:14px}
+dialog{border:0;border-radius:8px;width:min(460px,94vw);background:var(--paper);color:var(--ink);padding:clamp(20px,3vw,32px);max-height:92dvh}
+dialog::backdrop{background:#091820b5}
+dialog .section-title{margin-bottom:20px}
+dialog .section-title h2{font-size:27px}
+#close{font-size:28px;line-height:1;width:36px;height:36px;flex:none}
+label,legend{font-weight:bold}
+select{appearance:none;width:100%;margin:7px 0 18px;padding:12px 33px 12px 12px;border:1px solid #9fa9a9;border-radius:4px;background:white url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 9'%3E%3Cpath d='M1 1L7 7L13 1' fill='none' stroke='%23142933' stroke-width='2'/%3E%3C/svg%3E") right 12px center/14px no-repeat}
+.step{border:1px solid #9fa9a9;border-radius:4px;background:white}
+.step button{width:42px;height:42px;font-size:21px}
+.step input{width:42px;border:0;text-align:center;appearance:textfield}
+.step input::-webkit-inner-spin-button{appearance:none}
+fieldset{border:0;padding:0;margin:18px 0 10px}
+fieldset label,#redeem{display:flex;align-items:center;gap:7px;font-weight:400;padding:7px 0;cursor:pointer}
+input{accent-color:var(--green)}
+input:is([type=radio],[type=checkbox]){width:18px;height:18px;flex:none}
+#forecast{background:#e6eeea;padding:14px;color:#174e4b;font-size:15px;white-space:pre-line}
+dialog .primary{width:100%;margin-top:20px}
+#info p+p{margin-top:14px}
+@media(max-width:1050px){
+.track,.credit{padding:24px}.destinations a{flex-direction:column;text-align:center;padding:0 10px}
+.track{width:60%}.strip p{font-size:14px}.cover p{max-width:54%}.seal{width:76px}
+}
+@media(max-width:900px){
+.track,.credit{flex-direction:column;justify-content:space-between;align-items:flex-start}.mark{width:44px}
+.cover:before{left:34%;background-position:46% center}.cover p,.notice{max-width:60%}.cover h1{font-size:46px}
+}
+@media(max-width:700px){
+.bar{height:58px}.logo{font-size:24px}#languages button{font-size:13px;padding:9px 7px}
+.tools{min-height:54px}.cover{padding:clamp(160px,43vw,235px) 22px 24px}
+.cover:before{inset:0 0 auto;height:clamp(204px,56vw,308px);background:linear-gradient(0deg,#10232f 0%,rgba(16,35,47,.55) 20%,transparent 48%),url('../../assets/hotels/sporthotel-schoenau/hero-desktop.webp') center 46%/cover}
+.cover h1{font-size:clamp(34px,8.9vw,50px);margin:10px 0}.cover p,.notice{max-width:none}.cover p{font-size:16px}
+.kicker{font-size:12px;gap:9px}.kicker svg{width:39px}
+.cover .primary{margin:20px 0 14px;width:100%;padding-inline:6px}
+.notice{font-size:13px}.strip{display:block}.track,.credit{width:auto;padding:21px 22px;gap:12px}
+.stamps{width:100%;justify-content:space-between;max-width:345px}.mark{width:min(13vw,52px)}
+.credit{flex-direction:row;align-items:center;border:0;border-top:2px dashed #d0cfc4}
+.credit:before,.credit:after{top:-10px}.credit:after{left:auto;right:-9px}
+.credit strong{font-size:32px}.strip h2{font-size:18px}
+.tour,.history{margin:30px 0}.destinations{grid-template-columns:repeat(2,1fr);row-gap:24px;padding:20px 0}
+.destinations a:nth-child(odd){border:0}.destinations a{gap:8px}.destinations strong{font-size:16px}
+#list li{font-size:15px}.section-title{gap:8px}#visited{font-size:14px}
+}
+@media(max-width:370px){
+.logo{font-size:21px}#languages button{padding:8px 5px}
+.cover,.track,.credit{padding-inline:15px}.notice{font-size:12px}.cover .primary{font-size:15px}
+.credit strong{font-size:26px}.section-title h2{font-size:24px}
+}
