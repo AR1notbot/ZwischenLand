@@ -93,15 +93,23 @@ window.ZL_HOTELS = [
     "summary": "Ein Ort zum Übernachten zwischen Rhön und fränkischer Landschaft.",
     "description": "Das Hotel Rhöner Land in Oberthulba bietet verschiedene Zimmerkategorien und Ferienunterkünfte. Es ist eine Station für Reisen in die Rhön und ins fränkische Umland.",
     "address": ["Zum Weißen Kreuz 20", "97723 Oberthulba"],
-    "details": "Die Hotelwebsite informiert über Zimmer, Frühstück und Parkmöglichkeiten. Aktuelle Leistungen und Verfügbarkeit bitte direkt beim Hotel prüfen.",
+    "details": "Self-Check-in per Schlüsselausgabeautomat, kostenfreie Parkplätze und Frühstück an ausgewählten Tagen. Aktuelle Angebote und Verfügbarkeit bitte direkt beim Hotel prüfen.",
     "region_text": "Die Rhön lädt zu Spaziergängen, Wanderungen und Ausflügen ein. Auch das nahe Bad Kissingen eröffnet weitere Möglichkeiten, die Region zu entdecken.",
     "attractions": ["Rhön", "Bad Kissingen", "Fränkische Landschaft"],
-    "website": "https://www.hotel-rl.de/",
+    "website": "https://hotel-rl.de/",
     "sources": ["https://www.hotel-rl.de/", "https://www.hotel-rl.de/impressum.html"],
     "palette": {"primary": "#343E30", "accent": "#B9BD8D", "subtitle": "#D7D9B6"},
     "active": false,
     "href": "uebernachten/rhoener-land/index.html",
-    "hero_photo": null,
+    "hero_photo": {
+      "src": "assets/hotels/rhoener-land/hero-desktop.webp",
+      "mobile_src": "assets/hotels/rhoener-land/hero-mobile.webp",
+      "alt": "KI-bearbeitete Ansicht des Hotels Rhöner Land mit rotem Ziegeldach und Garten",
+      "credit": "KI-bearbeitete Visualisierung · keine Originalaufnahme",
+      "source": "Vom Autor bereitgestellter Screenshot von https://hotel-rl.de/; KI-Bearbeitung, 17.12.2026.",
+      "rights_status": "author_confirmed_use",
+      "preview_only": true
+    },
     "region_photo": null,
     "related_journal": []
   }
