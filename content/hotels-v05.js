@@ -2,22 +2,48 @@ window.ZL_HOTELS = [
   {
     "id": "sporthotel-schoenau",
     "title": "Sporthotel Schönau",
-    "title_lines": ["Sporthotel", "Schönau"],
+    "title_lines": [
+      "Sporthotel",
+      "Schönau"
+    ],
     "subtitle": "am Königssee",
     "place": "Schönau am Königssee",
     "region": "Berchtesgadener Land",
     "summary": "Ein Ausgangspunkt für Tage zwischen Bergen und Seen.",
-    "description": "Zwischen Berchtesgaden und Königssee gelegen, bietet das Sporthotel einen Ausgangspunkt für Ausflüge in die Berchtesgadener Alpen.",
-    "address": ["Oberschönauer Straße 19", "83471 Schönau am Königssee"],
-    "details": "Aktuelle Zimmer, Ausstattung und Verfügbarkeit finden Sie auf der Website des Hotels.",
-    "region_text": "Die Region gehört zur Reise: vom Königssee bis in die Berchtesgadener Bergwelt. Hier finden später passende Geschichten und Ausflugsideen aus dem Journal ihren Platz.",
-    "attractions": ["Königssee", "Berchtesgaden", "Nationalpark"],
-    "website": "https://sporthotel-schoenau.mydirectstay.com/de/index.html",
-    "sources": ["https://sporthotel-schoenau.mydirectstay.com/de/index.html", "https://www.sporthotel-schoenau.de/Impressum.htm"],
-    "palette": {"primary": "#20292D", "accent": "#EDBD87", "subtitle": "#F0D7B8"},
+    "description": "Zwischen Berchtesgaden und dem Königssee liegt das traditionsreiche Sporthotel Schönau. Von hier eröffnet sich der Blick auf die Berchtesgadener Bergwelt.",
+    "address": [
+      "Oberschönauer Straße 19",
+      "83471 Schönau am Königssee"
+    ],
+    "details": "Frühstück, WLAN und kostenfreie Parkplätze werden auf der Hotelwebsite beschrieben. Aktuelle Zimmer und Verfügbarkeit bitte direkt beim Hotel prüfen.",
+    "region_text": "Vom Königssee bis zum Nationalpark Berchtesgaden: Die Umgebung lädt zu Wanderungen, Spaziergängen und Entdeckungen in den Alpen ein.",
+    "attractions": [
+      "Königssee",
+      "Berchtesgaden",
+      "Nationalpark"
+    ],
+    "website": "https://www.sporthotel-schoenau.de/",
+    "sources": [
+      "https://www.sporthotel-schoenau.de/",
+      "https://www.sporthotel-schoenau.de/Impressum.htm",
+      "https://sporthotel-schoenau.mydirectstay.com/de/index.html"
+    ],
+    "palette": {
+      "primary": "#20292D",
+      "accent": "#EDBD87",
+      "subtitle": "#F0D7B8"
+    },
     "active": false,
     "href": "uebernachten/sporthotel-schoenau/index.html",
-    "hero_photo": null,
+    "hero_photo": {
+      "src": "assets/hotels/sporthotel-schoenau/hero-desktop.webp",
+      "mobile_src": "assets/hotels/sporthotel-schoenau/hero-mobile.webp",
+      "alt": "Künstlerische Winterlandschaft mit alpinen Häusern, verschneiten Bergen und einem mechanisch gestalteten Sternenhimmel",
+      "credit": "Künstlerische Vision des Autors · Bergblick vom Hotel · keine Hotelaufnahme",
+      "source": "Eigenes Werk des Autors, bereitgestellt am 17.12.2026; Berge nach dem Ausblick vom Hotel, Gebäude frei interpretiert.",
+      "rights_status": "author_confirmed_use",
+      "preview_only": true
+    },
     "region_photo": null,
     "related_journal": []
   },
