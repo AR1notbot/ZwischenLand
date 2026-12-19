@@ -48,6 +48,20 @@ window.ZL_CATALOG = {
   ],
   "articles": [
     {
+      "id": "bad-reichenhall-florianiplatz",
+      "title": "Licht über dem Florianiplatz",
+      "summary": "Weihnachtliche Lichter auf dem Florianiplatz und ein fernes Leuchten am Predigtstuhl.",
+      "publication_date": "2026-12-19",
+      "issue": "2026/12",
+      "cover": "journal/2026/12/bad-reichenhall-florianiplatz/images/florianiplatz-01.webp",
+      "href": "journal/2026/12/bad-reichenhall-florianiplatz/index.html",
+      "category": null,
+      "hotel_id": null,
+      "role": "article",
+      "layout": "text",
+      "status": "published"
+    },
+    {
       "id": "berchtesgaden-schlossplatz",
       "title": "Was gibt es Schöneres als vorweihnachtliche Schaufenster?",
       "summary": "Ein Blick aus dem Café auf den Schlossplatz im vorweihnachtlichen Berchtesgaden.",
@@ -174,3 +188,4 @@ window.ZL_CATALOG = {
     }
   ]
 };
+
