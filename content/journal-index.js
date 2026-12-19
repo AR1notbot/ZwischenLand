@@ -137,6 +137,16 @@ window.ZL_CATALOG = {
       "status": "draft"
     },
     {
+      "id": "krakow-ciut-ciut-tsolikouri",
+      "title": "Ciut Ciut – Tsolikouri im Glas",
+      "summary": "Ein Abend in Krakau und ein Glas georgischer Bernsteinwein.",
+      "publication_date": "2026-12-19",
+      "cover": "kaffee-wein/krakow-ciut-ciut-tsolikouri/images/krakow-ciut-ciut-tsolikouri-B.webp",
+      "href": "kaffee-wein/krakow-ciut-ciut-tsolikouri/index.html",
+      "category": null,
+      "status": "published"
+    },
+    {
       "id": "mumm-jahrgangssekt-edeka",
       "title": "Mumm & Co. Jahrgangssekt Extra Dry: Ein unprätentiöser Fund aus dem Edeka-Regal",
       "summary": "Ein unprätentiöser Fund aus dem Edeka-Regal – und was Jahrgangssekt Extra Dry bedeutet.",
