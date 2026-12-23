@@ -73,3 +73,11 @@ summary::-webkit-details-marker{display:none}
 }
 @media(max-width:590px){.homes{grid-template-columns:1fr}.house figure{aspect-ratio:16/10}.seal img{width:53%}.hub{padding-inline:20px}.house .region{margin-top:16px}.house p{margin:8px 0 13px}.house b{font-size:16px}}
 @media(max-width:360px){.zl-mast .word svg{display:none}}
+.club-page .lead{padding-bottom:18px}
+.club-intro{font-size:clamp(17px,2vw,22px);max-width:680px;margin:0}
+.club-sections{max-width:980px}
+.club-returns{display:flex;flex-wrap:wrap;gap:14px;margin-top:24px}
+.club-returns a{border:1px solid var(--ink);padding:11px 22px;font-weight:600}
+.journal-archive,.journal-language{display:block;width:fit-content;margin:12px auto;font-size:14px}
+.journal-archive{border-bottom:1px solid #b68750;padding-bottom:3px}
+.magazine-tiles .tile strong{overflow-wrap:anywhere;max-width:100%}

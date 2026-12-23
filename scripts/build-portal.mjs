@@ -20,7 +20,7 @@ const icons=['<path d="M4 35V17L21 5l17 12v18M1 35h40M1 18 21 3l20 15M17 35V24h8
 const languages=['de','en','uk']
 for(const [i,l] of languages.entries()){
  const t=(...values)=>values[i],hot=t('Hotels','Hotels','Готелі'),jr=t('Journal','Journal','Журнал'),all=t('Alle Hotels','All hotels','Усі готелі')
- const H='hotels/'+l+'/',J='journal/'+l+'/',G=l+'/'
+ const H='hotels/'+l+'/',J='journal/'+l+'/',C='club/'+l+'/',G=l+'/'
  const link=h=>H+h.id+'/'
  const header=(route,part='')=>'<header class="zl-mast '+(part?'inner':'')+'"><a class="word" href="'+G+'">'+crest+'<span>Zwischen<i>Land</i>.</span></a>'+(part?'<nav class="sections"><a '+(part==='H'?'aria-current="page"':'')+' href="'+H+'">'+hot+'</a><a '+(part==='J'?'aria-current="page"':'')+' href="'+J+'">'+jr+'</a></nav>':'<span class="strap">'+t('Bayern · Alpen · und mehr','Bavaria · Alps · and more','Баварія · Альпи · і більше')+'</span>')+'<nav class="langs" aria-label="'+t('Sprache','Language','Мова')+'">'+languages.map((x,k)=>'<a lang="'+x+'" title="'+['Deutsch','English','Українська'][k]+'" '+(x===l?'aria-current="page"':'')+' href="'+route(x)+'">'+x.toUpperCase()+'</a>').join('')+'</nav></header>'
  const head=(title,base,extra='')=>'<!doctype html><html lang="'+l+'"><head><meta charset="utf-8"><base href="'+base+'"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>'+escape(title)+' · ZwischenLand</title>'+extra+'<link rel="stylesheet" href="css/portal.css"><script defer src="js/portal.js"></script></head>'
@@ -34,7 +34,10 @@ for(const [i,l] of languages.entries()){
  const notice=t('Vorschau · Partnerschaften und Bildfreigaben sind noch zu bestätigen.','Preview · Partnerships and image approvals are pending.','Попередній перегляд · Партнерство та дозвіл на використання зображень ще потребують підтвердження.')
  const title=t('Vier Hotels in Bayern','Four hotels in Bavaria','Чотири готелі в Баварії')
  const stops=['sporthotel-schoenau','bad-fuessing','jugend-hotel-nuernberg','rhoener-land'].map(id=>active.find(h=>h.id===id)).filter(Boolean)
- const hub='<body>'+header(x=>'hotels/'+x+'/','H')+'<main class="hub"><div class="lead"><h1>'+title+'</h1><nav><a href="'+H+'#tour">Grand Tour</a><a href="'+H+'#club">ZwischenLand Club</a></nav></div><div class="homes">'+active.map(card).join('')+'</div><div class="kit"><details id="tour"><summary>Grand Tour</summary><p>'+tour+'</p><ol class="route">'+stops.map(h=>'<li><a href="'+link(h)+'">'+h.place+'</a></li>').join('')+'</ol></details><details id="club"><summary>ZwischenLand Club</summary><p>'+club+'</p></details></div><p class="notice">'+notice+'</p></main></body></html>'
+ const hub='<body>'+header(x=>'hotels/'+x+'/','H')+'<main class="hub"><div class="lead"><h1>'+title+'</h1><nav><a id="tour" href="'+C+'#tour" data-club-route>Grand Tour</a><a id="club" href="'+C+'" data-club-route>ZwischenLand Club</a></nav></div><div class="homes">'+active.map(card).join('')+'</div><p class="notice">'+notice+'</p></main></body></html>'
+ const clubPage='<body>'+header(x=>'club/'+x+'/','C')+'<main class="hub club-page"><div class="lead"><h1>ZwischenLand Club</h1></div><p class="club-intro">'+t('Gemeinsam Bayern entdecken – unterwegs und im Journal.','Discover Bavaria together, on the road and in the journal.','Разом відкриваємо Баварію — у подорожах і на сторінках журналу.')+'</p><section class="kit club-sections"><details open id="tour"><summary>Grand Tour</summary><p>'+tour+'</p><ol class="route">'+stops.map(h=>'<li><a href="'+link(h)+'">'+escape(h.place)+'</a></li>').join('')+'</ol></details><details id="membership"><summary>'+t('Mitgliedschaft','Membership','Членство')+'</summary><p>'+club+'</p></details><details id="bonuses"><summary>'+t('Punkte &amp; Vorteile','Points &amp; benefits','Бали й переваги')+'</summary><p>'+t('Punkte für Direktbuchungen sind geplant. Die Bedingungen und Vorteile werden noch ausgearbeitet.','Points for direct bookings are planned. Terms and benefits are still being developed.','Плануємо бали за пряме бронювання. Умови та переваги ще розробляються.')+'</p></details></section><nav class="club-returns" aria-label="'+t('Zurück','Return','Повернутися')+'"><a href="'+H+'">'+hot+'</a><a href="'+J+'">'+jr+'</a></nav></main></body></html>'
+ write(C+'index.html',head('ZwischenLand Club','../../')+clubPage)
+ if(!i)write('club/index.html',head('ZwischenLand Club','../')+clubPage.replace('<body>','<body data-default="club/">'))
  write(H+'index.html',head(title,'../../')+hub)
  if(!i){
   for(const [p,base,body,dest] of [['index.html','./',entry,''],['hotels/index.html','../',hub,'hotels/'],['uebernachten/index.html','../',hub,'hotels/']]){
@@ -56,9 +59,9 @@ for(const [i,l] of languages.entries()){
   const css='<link rel="stylesheet" href="css/hotel-profile-v01.css">'
   write(link(h)+'index.html',head(h.title,'../../../',css)+body)
  }
- const dial=t('Aktuelle Ausgabe','Current issue','Поточний випуск')
- const bar='<nav class="journalLinks"><a href="'+issue.href+'">'+dial+'</a><a href="journal/archiv/index.html">'+t('Archiv','Archive','Архів')+'</a><a href="kaffee-wein/index.html">Wein &amp; Kaffee</a>'+(i?'<span>'+t('','Articles in German','Статті німецькою')+'</span>':'')+'</nav>'
- const magazine=original.slice(original.indexOf('<body>')).replace(/<header>.*?<\/header>/,header(x=>'journal/'+x+'/','J')+bar).replace(/<section class="hotels".*?<\/section>/,'').replace('<main id="home">','<main id="home" lang="de">').replace('id="feed"','id="feed" data-magazine')
+ const archive='<a lang="'+l+'" class="journal-archive" href="journal/archiv/index.html">'+t('Zum Journalarchiv','Journal archive','Архів журналу')+'</a>'
+ const articleNote=i?'<p lang="'+l+'" class="journal-language">'+t('','Articles in German','Статті німецькою')+'</p>':''
+ const magazine=original.slice(original.indexOf('<body>')).replace(/<header>.*?<\/header>/,header(x=>'journal/'+x+'/','J')).replace(/<section class="hotels".*?<\/section>/,'').replace('<main id="home">','<main id="home" lang="de">').replace('id="feed"','id="feed" data-magazine="'+l+'"').replace('href="uebernachten/index.html">Übernachten','href="'+C+'">ZwischenLand Club').replace('</noscript></div>','</noscript></div>'+articleNote+archive)
  const styles='<link rel="stylesheet" href="css/homepage-v05.css"><link rel="stylesheet" href="css/homepage-hero-v01.css">'
  write(J+'index.html',head(jr,'../../',styles)+magazine)
  if(!i)write('journal/index.html',head(jr,'../',styles)+magazine.replace('<body>','<body data-default="journal/">'))
