@@ -88,6 +88,20 @@ window.ZL_CATALOG = {
       "status": "approved"
     },
     {
+      "id": "gaisberg-andere-perspektive",
+      "title": "Die Welt aus einer anderen Perspektive",
+      "summary": "Der Berg ist nicht kleiner geworden. Nur der Horizont ist weiter geworden.",
+      "publication_date": "2026-12-24",
+      "issue": "2026/12",
+      "cover": "journal/2026/12/gaisberg-andere-perspektive/images/gaisberg-panorama.webp",
+      "href": "journal/2026/12/gaisberg-andere-perspektive/index.html",
+      "category": null,
+      "hotel_id": null,
+      "role": "article",
+      "layout": "text",
+      "status": "published"
+    },
+    {
       "id": "gruttenstein",
       "title": "Burg Gruttenstein",
       "summary": "Der Blick nach Süden.",
